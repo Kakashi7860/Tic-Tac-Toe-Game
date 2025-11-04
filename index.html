@@ -8,8 +8,28 @@
 </head>
 <body>
   <div class="container" role="application" aria-label="Tic Tac Toe game">
+    <div class="top-controls">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button class="mode-toggle" id="modeToggle" aria-label="Toggle game mode">🤖</button>
+    </div>
+
     <h1>Tic Tac Toe</h1>
     <p class="sub">Simple game for two players — tap a square to play!</p>
+
+    <div class="scoreboard">
+      <div class="score-item">
+        <span class="player x">Player X</span>
+        <span class="score" id="scoreX">0</span>
+      </div>
+      <div class="score-item draws">
+        <span class="label">Draws</span>
+        <span class="score" id="scoreDraws">0</span>
+      </div>
+      <div class="score-item">
+        <span class="player o">Player O</span>
+        <span class="score" id="scoreO">0</span>
+      </div>
+    </div>
 
     <div class="status" id="status">Player X's turn</div>
 
